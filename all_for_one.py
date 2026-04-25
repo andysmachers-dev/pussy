@@ -278,7 +278,7 @@ print(f"EfficientNetB0\t{efficientnet_acc:.4f}\t\t{efficientnet_size:.2f}\t\t{ef
 
 
 
-# LAB 3
+# LAB 3 - Apply transfer learning using pre-trained convolutional neural networks and analyse its effectiveness on a custom image classification task
 
 
 # -*- coding: utf-8 -*-
@@ -394,7 +394,8 @@ for img_path in uploaded.keys():
 
 
 
-    # Lab 4
+    # Lab 4 - Perform feature visualisation and analysis in convolutional neural networks to study learned filters. featuremaps, and representation
+#Icarning behaviour
 
 
 
@@ -609,7 +610,7 @@ plt.show()
 
 
 
-# LAB 5 - YOLO
+# LAB 5 - Implement an object detection or image segmentation model using YOLO or U-Net and evaluate performance using appropriate metrics.
 
 # -*- coding: utf-8 -*-
 """ADLA LAB 5 YOLO latest.ipynb
@@ -823,7 +824,7 @@ plt.axis("off")
 plt.show()
 
 
-#LAB 6
+#LAB 6 - Implement Graph Neural Network models such as Graph Convolutional Networks (GCN) or GraphSAGE using 25/ 03/2026 a graph dataset and analyse node classification or link prediction performance.
 
 # -*- coding: utf-8 -*-
 """ADLA LAB 6 latest.ipynb
@@ -920,7 +921,7 @@ print("GraphSAGE Accuracy on CiteSeer:", acc_sage)
 
 
 
-#LAB 7
+#LAB 7 - Apply graph learning to large-scale graphs and evaluate the impact of sampling strategics on training efficiency and prediction accuracy.
 
 # -*- coding: utf-8 -*-
 """ADLA LAB 7 latest .ipynb
@@ -1002,7 +1003,7 @@ print("Final Accuracy:", accuracy)
 
 
 
-#LAB 8
+#LAB 8 - Apply model compression techniques such as pruning or knowledge distillation and evaluate their impact on model size, inferencespeed, and predictive performance
 
 
 # -*- coding: utf-8 -*-
